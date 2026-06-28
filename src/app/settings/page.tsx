@@ -83,7 +83,7 @@ export default function SettingsPage() {
                     <div className="grid grid-cols-2 gap-4">
                        <div>
                         <label className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-2 block">Studio Name</label>
-                        <input type="text" defaultValue="Amour Affairs" className="w-full h-10 px-3 bg-muted/30 border border-border/50 rounded-lg text-foreground focus:outline-none focus:border-primary/50" />
+                        <input type="text" defaultValue="AJ Photography" className="w-full h-10 px-3 bg-muted/30 border border-border/50 rounded-lg text-foreground focus:outline-none focus:border-primary/50" />
                       </div>
                       <div>
                         <label className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-2 block">Tagline</label>
@@ -93,7 +93,7 @@ export default function SettingsPage() {
                     <div className="grid grid-cols-2 gap-4">
                        <div>
                         <label className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-2 block">Email</label>
-                        <input type="email" defaultValue="hello@amouraffairs.in" className="w-full h-10 px-3 bg-muted/30 border border-border/50 rounded-lg text-foreground focus:outline-none focus:border-primary/50" />
+                        <input type="email" defaultValue="hello@ajphotography.in" className="w-full h-10 px-3 bg-muted/30 border border-border/50 rounded-lg text-foreground focus:outline-none focus:border-primary/50" />
                       </div>
                       <div>
                         <label className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mb-2 block">Phone / WhatsApp</label>

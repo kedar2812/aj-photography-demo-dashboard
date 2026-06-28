@@ -137,56 +137,56 @@ export const teamMembers: TeamMember[] = [
   {
     id: "TM-001", name: "Kedar Gurav", role: "Lead Photographer", status: "Available",
     skills: ["Wedding", "Portrait", "Commercial"], upcomingShootsCount: 4,
-    phone: "+91 98765 43210", email: "kedar@amouraffairs.in", avatarInitials: "KG",
+    phone: "+91 98765 43210", email: "kedar@ajphotography.in", avatarInitials: "KG",
     joinDate: "2020-01-15", bio: "Founder & Lead Creative with 10 years shooting luxury weddings.",
     equipment: ["Sony A7RV", "Sony 24-70mm GM II", "Profoto A10"], rating: 4.9, onTimeDeliveryRate: 98, monthEarnings: 150000
   },
   {
     id: "TM-002", name: "Rajat Kulkarni", role: "Photographer", status: "On Shoot",
     currentAssignment: "JW Marriott Hinjawadi Wedding", skills: ["Wedding", "Candid", "Event"], upcomingShootsCount: 6,
-    phone: "+91 87654 32109", email: "rajat@amouraffairs.in", avatarInitials: "RK",
+    phone: "+91 87654 32109", email: "rajat@ajphotography.in", avatarInitials: "RK",
     joinDate: "2021-06-01", bio: "Master of candid moments. Specializes in Maharashtrian weddings.",
     equipment: ["Sony A7IV", "Sony 35mm f/1.4 GM"], rating: 4.7, onTimeDeliveryRate: 95, monthEarnings: 65000
   },
   {
     id: "TM-003", name: "Nikhil Thapar", role: "Photo Editor", status: "Editing",
     currentAssignment: "Editing Ritz-Carlton Gala", skills: ["Color Grading", "Retouching", "Lightroom"], upcomingShootsCount: 0,
-    phone: "+91 76543 21098", email: "nikhil@amouraffairs.in", avatarInitials: "NT",
-    joinDate: "2022-03-10", bio: "Fast and precise editor. Maintains the signature warm Amour Affairs tone.",
+    phone: "+91 76543 21098", email: "nikhil@ajphotography.in", avatarInitials: "NT",
+    joinDate: "2022-03-10", bio: "Fast and precise editor. Maintains the signature warm AJ Photography tone.",
     equipment: ["Mac Studio M2", "Eizo ColorEdge 27", "Wacom Intuos"], rating: 4.8, onTimeDeliveryRate: 99, monthEarnings: 55000
   },
   {
     id: "TM-004", name: "Sunil Mehta", role: "Cinematographer", status: "On Leave",
     skills: ["Wedding Films", "Documentary", "Gimbal"], upcomingShootsCount: 2,
-    phone: "+91 65432 10987", email: "sunil@amouraffairs.in", avatarInitials: "SM",
+    phone: "+91 65432 10987", email: "sunil@ajphotography.in", avatarInitials: "SM",
     joinDate: "2022-08-20", bio: "Cinematic storyteller with an eye for dramatic lighting.",
     equipment: ["FX3", "DJI RS3 Pro", "Sirui Anamorphic Set"], rating: 4.9, onTimeDeliveryRate: 92, monthEarnings: 85000
   },
   {
     id: "TM-005", name: "Priya Desai", role: "Photographer", status: "Available",
     skills: ["Pre-Wedding", "Maternity", "Portrait"], upcomingShootsCount: 5,
-    phone: "+91 99887 76655", email: "priya@amouraffairs.in", avatarInitials: "PD",
+    phone: "+91 99887 76655", email: "priya@ajphotography.in", avatarInitials: "PD",
     joinDate: "2023-01-10", bio: "Specializes in intimate portraits and pre-wedding conceptual shoots.",
     equipment: ["Canon R6 Mark II", "RF 85mm f/1.2"], rating: 4.8, onTimeDeliveryRate: 96, monthEarnings: 60000
   },
   {
     id: "TM-006", name: "Arjun Nair", role: "Drone Operator", status: "On Shoot",
     currentAssignment: "Lavasa Pre-Wedding", skills: ["Aerial Videography", "FPV", "Landscape"], upcomingShootsCount: 3,
-    phone: "+91 88776 65544", email: "arjun@amouraffairs.in", avatarInitials: "AN",
+    phone: "+91 88776 65544", email: "arjun@ajphotography.in", avatarInitials: "AN",
     joinDate: "2023-05-15", bio: "Licensed drone pilot pushing the limits of aerial cinematography.",
     equipment: ["DJI Mavic 3 Cine", "DJI FPV"], rating: 4.6, onTimeDeliveryRate: 100, monthEarnings: 45000
   },
   {
     id: "TM-007", name: "Sneha Joshi", role: "Photo Editor", status: "Available",
     skills: ["Album Design", "Retouching"], upcomingShootsCount: 0,
-    phone: "+91 77665 54433", email: "sneha@amouraffairs.in", avatarInitials: "SJ",
+    phone: "+91 77665 54433", email: "sneha@ajphotography.in", avatarInitials: "SJ",
     joinDate: "2024-02-01", bio: "Detail-oriented album designer and editor.",
     equipment: ["M2 MacBook Pro 16", "BenQ 27 in"], rating: 4.7, onTimeDeliveryRate: 94, monthEarnings: 40000
   },
   {
     id: "TM-008", name: "Vikram Rao", role: "Videographer", status: "Available",
     skills: ["Event Coverage", "Highlights"], upcomingShootsCount: 4,
-    phone: "+91 66554 43322", email: "vikram@amouraffairs.in", avatarInitials: "VR",
+    phone: "+91 66554 43322", email: "vikram@ajphotography.in", avatarInitials: "VR",
     joinDate: "2024-04-10", bio: "Reliable robust event shooter.",
     equipment: ["Sony A7SIII", "24-105mm G"], rating: 4.5, onTimeDeliveryRate: 93, monthEarnings: 50000
   }

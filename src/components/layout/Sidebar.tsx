@@ -42,7 +42,7 @@ export function Sidebar() {
           <Camera className="h-5 w-5 text-primary-foreground" />
         </div>
         <div>
-          <h1 className="text-[16px] font-bold text-foreground leading-tight tracking-tight">Amour Affairs</h1>
+          <h1 className="text-[16px] font-bold text-foreground leading-tight tracking-tight">AJ Photography</h1>
           <p className="text-[11px] text-muted-foreground font-medium mt-0.5">Photography Studio</p>
         </div>
       </div>
@@ -113,10 +113,10 @@ export function Sidebar() {
       <div className="p-5 border-t border-border/50">
         <div className="p-3 bg-sidebar-accent/50 rounded-xl flex items-center gap-3 cursor-pointer hover:bg-sidebar-accent transition-colors">
           <div className="h-8 w-8 rounded-lg bg-primary/10 flex items-center justify-center">
-            <span className="text-[13px] font-bold text-primary">AA</span>
+            <span className="text-[13px] font-bold text-primary">AJ</span>
           </div>
           <div className="flex-1 min-w-0">
-            <p className="text-[13px] font-semibold text-foreground truncate">Amour Affairs</p>
+            <p className="text-[13px] font-semibold text-foreground truncate">AJ Photography</p>
             <p className="text-[11px] text-muted-foreground truncate">Photography Studio</p>
           </div>
           <Settings className="h-4 w-4 text-muted-foreground" />

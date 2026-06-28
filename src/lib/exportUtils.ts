@@ -1,5 +1,5 @@
 // src/lib/exportUtils.ts
-// Universal export engine for Amour Affairs Dashboard
+// Universal export engine for AJ Photography Dashboard
 
 import * as XLSX from "xlsx";
 import jsPDF from "jspdf";
@@ -72,7 +72,7 @@ export function downloadPDF(datasets: DatasetSheet[], filename: string, title: s
   doc.setTextColor(201, 169, 110); // #c9a96e gold
   doc.setFontSize(18);
   doc.setFont("helvetica", "bold");
-  doc.text("AMOUR AFFAIRS", 14, 14);
+  doc.text("AJ PHOTOGRAPHY", 14, 14);
 
   doc.setTextColor(255, 255, 255);
   doc.setFontSize(10);
@@ -144,7 +144,7 @@ export function downloadPDF(datasets: DatasetSheet[], filename: string, title: s
         doc.setFontSize(7);
         doc.setTextColor(160, 160, 160);
         doc.text(
-          `Amour Affairs · Confidential · Page ${doc.getNumberOfPages()}`,
+          `AJ Photography · Confidential · Page ${doc.getNumberOfPages()}`,
           pageWidth / 2,
           pageH - 6,
           { align: "center" }

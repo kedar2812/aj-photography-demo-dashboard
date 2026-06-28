@@ -12,8 +12,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Amour Affairs | Studio Dashboard",
-  description: "Client and operations management dashboard for Amour Affairs Photography",
+  title: "AJ Photography | Studio Dashboard",
+  description: "Client and operations management dashboard for AJ Photography",
 };
 
 export default function RootLayout({

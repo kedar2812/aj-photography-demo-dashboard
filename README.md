@@ -1,4 +1,4 @@
-# Amour Affairs Dashboard
+# AJ Photography Dashboard
 
 A premium, modern dashboard designed for managing a photography studio's pipeline, lead sources, upcoming shoots, and overall financial performance. The dashboard features a clean geometry, frosted glass components, dynamic Framer Motion animations, and a comprehensive semantic dark mode.
 
